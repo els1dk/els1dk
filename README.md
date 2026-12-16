@@ -1,13 +1,8 @@
-<!-- ░░ HEADER ░░ -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:8c1a52,100:FF1493&height=200&section=header&text=Elsa%20Shyti&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=Backend%20%E2%80%A2%20AI%20%E2%80%A2%20Data%20Engineering&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=FF1493&center=true&vCenter=true&width=620&lines=Computer+Science+Engineering+student;Turning+messy+PDFs+into+clean+data+with+AI;Angular+%E2%80%A2+Node.js+%E2%80%A2+Python+%E2%80%A2+PostgreSQL;Currently+obsessed+with+LLM+pipelines" alt="Typing intro"/>
+<img src="Elsa shyti.gif" alt="Elsa Shyti, An Aspiring Software Engineer" width="100%"/>
 
-<br/>
-
-<img src="Elsa shyti.gif" alt="Welcome animation" width="420"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=18&pause=1400&color=C6C6B4&center=true&vCenter=true&width=640&height=44&lines=Computer+Science+Engineering+student;Turning+messy+PDFs+into+clean+data+with+AI;Backend+%C2%B7+AI+%C2%B7+Data+Engineering" alt="Typing intro"/>
 
 </div>
 
@@ -32,7 +27,7 @@ currently: building AI agents that read sustainability reports
 <div align="center">
 
 <a href="https://github.com/els1dk/esg_report">
-  <img src="https://github-readme-stats-two-beta-28.vercel.app/api/pin/?username=els1dk&repo=esg_report&bg_color=000000&title_color=ff1493&text_color=ffffff&icon_color=ff1493&border_color=ff1493" alt="esg_report"/>
+  <img src="https://github-readme-stats-two-beta-28.vercel.app/api/pin/?username=els1dk&repo=esg_report&bg_color=0d0b09&title_color=c6c6b4&text_color=a8a296&icon_color=c6c6b4&border_color=352b22" alt="esg_report"/>
 </a>
 
 </div>
@@ -45,36 +40,30 @@ currently: building AI agents that read sustainability reports
 
 <div align="center">
 
-<b>Frontend</b><br/>
-<img src="https://img.shields.io/badge/Angular-000000?style=for-the-badge&logo=angular&logoColor=FF1493"/>
-<img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=FF1493"/>
-<img src="https://img.shields.io/badge/SCSS-000000?style=for-the-badge&logo=sass&logoColor=FF1493"/>
-
-<b>Backend</b><br/>
-<img src="https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=node.js&logoColor=FF1493"/>
-<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=FF1493"/>
-<img src="https://img.shields.io/badge/Spring_Boot-000000?style=for-the-badge&logo=springboot&logoColor=FF1493"/>
-
-<b>Data</b><br/>
-<img src="https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=FF1493"/>
-<img src="https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=FF1493"/>
-<img src="https://img.shields.io/badge/SQLite-000000?style=for-the-badge&logo=sqlite&logoColor=FF1493"/>
-<img src="https://img.shields.io/badge/pandas-000000?style=for-the-badge&logo=pandas&logoColor=FF1493"/>
-
-<b>AI / ML / CV</b><br/>
-<img src="https://img.shields.io/badge/OpenAI-000000?style=for-the-badge&logo=openai&logoColor=FF1493"/>
-<img src="https://img.shields.io/badge/Gemini-000000?style=for-the-badge&logo=googlegemini&logoColor=FF1493"/>
-<img src="https://img.shields.io/badge/scikit--learn-000000?style=for-the-badge&logo=scikitlearn&logoColor=FF1493"/>
-<img src="https://img.shields.io/badge/NumPy-000000?style=for-the-badge&logo=numpy&logoColor=FF1493"/>
-<img src="https://img.shields.io/badge/SciPy-000000?style=for-the-badge&logo=scipy&logoColor=FF1493"/>
-<img src="https://img.shields.io/badge/Streamlit-000000?style=for-the-badge&logo=streamlit&logoColor=FF1493"/>
-
-<b>Languages & tools</b><br/>
-<img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=FF1493"/>
-<img src="https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=FF1493"/>
-<img src="https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=FF1493"/>
-<img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=FF1493"/>
-<img src="https://img.shields.io/badge/VS_Code-000000?style=for-the-badge&logo=visualstudiocode&logoColor=FF1493"/>
+<img src="https://img.shields.io/badge/Angular-1a1714?style=for-the-badge&logo=angular&logoColor=C6C6B4"/>
+<img src="https://img.shields.io/badge/TypeScript-1a1714?style=for-the-badge&logo=typescript&logoColor=C6C6B4"/>
+<img src="https://img.shields.io/badge/SCSS-1a1714?style=for-the-badge&logo=sass&logoColor=C6C6B4"/>
+<img src="https://img.shields.io/badge/Node.js-1a1714?style=for-the-badge&logo=node.js&logoColor=C6C6B4"/>
+<img src="https://img.shields.io/badge/Express-1a1714?style=for-the-badge&logo=express&logoColor=C6C6B4"/>
+<img src="https://img.shields.io/badge/Spring_Boot-1a1714?style=for-the-badge&logo=springboot&logoColor=C6C6B4"/>
+<br/>
+<img src="https://img.shields.io/badge/PostgreSQL-1a1714?style=for-the-badge&logo=postgresql&logoColor=C6C6B4"/>
+<img src="https://img.shields.io/badge/MySQL-1a1714?style=for-the-badge&logo=mysql&logoColor=C6C6B4"/>
+<img src="https://img.shields.io/badge/SQLite-1a1714?style=for-the-badge&logo=sqlite&logoColor=C6C6B4"/>
+<img src="https://img.shields.io/badge/pandas-1a1714?style=for-the-badge&logo=pandas&logoColor=C6C6B4"/>
+<img src="https://img.shields.io/badge/Streamlit-1a1714?style=for-the-badge&logo=streamlit&logoColor=C6C6B4"/>
+<br/>
+<img src="https://img.shields.io/badge/OpenAI-1a1714?style=for-the-badge&logo=openai&logoColor=C6C6B4"/>
+<img src="https://img.shields.io/badge/Gemini-1a1714?style=for-the-badge&logo=googlegemini&logoColor=C6C6B4"/>
+<img src="https://img.shields.io/badge/scikit--learn-1a1714?style=for-the-badge&logo=scikitlearn&logoColor=C6C6B4"/>
+<img src="https://img.shields.io/badge/NumPy-1a1714?style=for-the-badge&logo=numpy&logoColor=C6C6B4"/>
+<img src="https://img.shields.io/badge/SciPy-1a1714?style=for-the-badge&logo=scipy&logoColor=C6C6B4"/>
+<br/>
+<img src="https://img.shields.io/badge/Python-1a1714?style=for-the-badge&logo=python&logoColor=C6C6B4"/>
+<img src="https://img.shields.io/badge/Java-1a1714?style=for-the-badge&logo=openjdk&logoColor=C6C6B4"/>
+<img src="https://img.shields.io/badge/C-1a1714?style=for-the-badge&logo=c&logoColor=C6C6B4"/>
+<img src="https://img.shields.io/badge/Git-1a1714?style=for-the-badge&logo=git&logoColor=C6C6B4"/>
+<img src="https://img.shields.io/badge/VS_Code-1a1714?style=for-the-badge&logo=visualstudiocode&logoColor=C6C6B4"/>
 
 </div>
 
@@ -84,18 +73,14 @@ currently: building AI agents that read sustainability reports
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats-two-beta-28.vercel.app/api?username=els1dk&show_icons=true&hide_border=true&bg_color=000000&title_color=ff1493&text_color=ffffff&icon_color=ff1493" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats-two-beta-28.vercel.app/api/top-langs/?username=els1dk&layout=compact&hide_border=true&bg_color=000000&title_color=ff1493&text_color=ffffff&langs_count=8" alt="Top languages"/>
+<img height="165" src="https://github-readme-stats-two-beta-28.vercel.app/api?username=els1dk&show_icons=true&hide_border=false&bg_color=0d0b09&title_color=c6c6b4&text_color=a8a296&icon_color=c6c6b4&border_color=352b22" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats-two-beta-28.vercel.app/api/top-langs/?username=els1dk&layout=compact&hide_border=false&bg_color=0d0b09&title_color=c6c6b4&text_color=a8a296&border_color=352b22&langs_count=8" alt="Top languages"/>
 
-<img src="https://github-readme-streak-stats-eight.vercel.app/?user=els1dk&theme=dark&hide_border=true&background=000000&ring=ff1493&fire=ff1493&currStreakLabel=ff1493&sideLabels=ffffff&dates=ffffff&stroke=ff1493" alt="Streak"/>
+<img src="https://github-readme-streak-stats-eight.vercel.app/?user=els1dk&hide_border=false&border=352b22&background=0d0b09&ring=c6c6b4&fire=a8a296&currStreakNum=c6c6b4&currStreakLabel=c6c6b4&sideNums=c6c6b4&sideLabels=a8a296&dates=7a7466&stroke=352b22" alt="Streak"/>
 
 <!-- Snake eating the contribution graph (made by .github/workflows/snake.yml) -->
-<picture>
-  <img alt="Snake animation" src="https://raw.githubusercontent.com/els1dk/els1dk/output/github-snake-dark.svg" width="100%"/>
-</picture>
+<img alt="Snake animation" src="https://raw.githubusercontent.com/els1dk/els1dk/output/github-snake-dark.svg" width="100%"/>
 
-<img src="https://komarev.com/ghpvc/?username=els1dk&color=ff1493&style=flat-square&label=profile+views" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=els1dk&color=a8a296&style=flat-square&label=profile+views" alt="Profile views"/>
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF1493,50:8c1a52,100:000000&height=120&section=footer" width="100%"/>
